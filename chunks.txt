@@ -1,0 +1,8 @@
+Docker images are read-only packages; containers are running instances of an image.
+running instances of an image. The USER instruction in a Dockerfile prevents a container from running as root.
+ontainer from running as root. Checkov scans Terraform files for misconfigurations before deployment, such as an SSH rule open to 0.0.0.0/0.
+an SSH rule open to 0.0.0.0/0. Trivy scans container images for known vulnerabilities in installed packages.
+ilities in installed packages. RBAC in Kubernetes grants a ServiceAccount only the specific permissions it actually needs.
+permissions it actually needs. A NetworkPolicy in Kubernetes can deny all traffic by default, then allow only what is needed.
+hen allow only what is needed. Bandit is a static analysis security tool (SAST) for Python source code.
+(SAST) for Python source code. Least privilege means granting only the access a user or process genuinely requires, nothing more.
